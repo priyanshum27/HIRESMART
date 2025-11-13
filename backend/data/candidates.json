@@ -1,0 +1,49 @@
+[
+  {
+    "id": "64dac996-302c-42a3-9c71-ed6e5ab2a039",
+    "name": "Rohit Singh",
+    "email": "rohit@example.com",
+    "phone": "9999911111",
+    "skills": [
+      "react",
+      "node",
+      "express",
+      "mongodb"
+    ],
+    "experience": 2,
+    "education": "B.Tech",
+    "status": "Applied",
+    "source": "LinkedIn"
+  },
+  {
+    "id": "5d6f0a4d-d3d1-431e-bfb5-e7bf56e165d0",
+    "name": "Ananya Gupta",
+    "email": "ananya@example.com",
+    "phone": "9999922222",
+    "skills": [
+      "python",
+      "flask",
+      "nlp",
+      "sql"
+    ],
+    "experience": 1.5,
+    "education": "BCA",
+    "status": "Applied",
+    "source": "Referral"
+  },
+  {
+    "id": "2b1c062b-41b2-4944-ba32-eae151164ca9",
+    "name": "Kabir Mehta",
+    "email": "kabir@example.com",
+    "phone": "9999933333",
+    "skills": [
+      "javascript",
+      "typescript",
+      "react"
+    ],
+    "experience": 1,
+    "education": "B.Tech",
+    "status": "Applied",
+    "source": "Walk-in"
+  }
+]

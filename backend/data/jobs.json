@@ -1,0 +1,82 @@
+[
+  {
+    "id": "job-seed-1",
+    "title": "Full Stack Developer",
+    "description": "React + Node developer for internal tools",
+    "skills": [
+      "react",
+      "node",
+      "express",
+      "mongodb",
+      "javascript"
+    ],
+    "exp_min": 1,
+    "exp_max": 3,
+    "location": "Bengaluru",
+    "created_at": "2025-11-10T00:00:00.000Z"
+  },
+  {
+    "id": "efca2761-5265-4b7c-acee-09e9351bd88b",
+    "title": "Full Stack Developer",
+    "description": "Build internal tools and dashboards",
+    "skills": [
+      "react",
+      "node",
+      "express",
+      "mongodb",
+      "javascript"
+    ],
+    "exp_min": 1,
+    "exp_max": 3,
+    "location": "Bengaluru",
+    "created_at": "2025-11-10T09:49:39.607Z"
+  },
+  {
+    "id": "fc9b42c3-4963-46ad-a1ae-037fb34dd7da",
+    "title": "Full Stack Developer",
+    "description": "Build internal tools and dashboards",
+    "skills": [
+      "react",
+      "node",
+      "express",
+      "mongodb",
+      "javascript"
+    ],
+    "exp_min": 1,
+    "exp_max": 3,
+    "location": "Bengaluru",
+    "created_at": "2025-11-10T09:49:43.199Z"
+  },
+  {
+    "id": "12ce722e-7016-4c1c-8629-395c8c91d2f3",
+    "title": "Full Stack Developer",
+    "description": "Build internal tools and dashboards",
+    "skills": [
+      "react",
+      "node",
+      "express",
+      "mongodb",
+      "javascript"
+    ],
+    "exp_min": 1,
+    "exp_max": 3,
+    "location": "Bengaluru",
+    "created_at": "2025-11-10T09:49:56.861Z"
+  },
+  {
+    "id": "3d58f6e3-d837-48d2-9348-8bd66c396c1d",
+    "title": "Full Stack Developer",
+    "description": "Build internal tools and dashboards",
+    "skills": [
+      "react",
+      "node",
+      "express",
+      "mongodb",
+      "javascript"
+    ],
+    "exp_min": 1,
+    "exp_max": 3,
+    "location": "Bengaluru",
+    "created_at": "2025-11-10T10:04:51.662Z"
+  }
+]

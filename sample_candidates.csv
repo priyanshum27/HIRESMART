@@ -1,0 +1,4 @@
+name,email,phone,skills,experience,education,source
+Rohit Singh,rohit@example.com,9999911111,"react, node, express, mongodb",2.0,B.Tech,LinkedIn
+Ananya Gupta,ananya@example.com,9999922222,"python, flask, nlp, sql",1.5,BCA,Referral
+Kabir Mehta,kabir@example.com,9999933333,"javascript, typescript, react",1.0,B.Tech,Walk-in
